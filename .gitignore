@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# User and meeting data
+recordings/
+transcripts/
+meeting-data/
+*.wav
+*.mp3
+*.m4a
+*.webm
+
+# Build artifacts and local tooling
+node_modules/
+dist/
+build/
+release/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
